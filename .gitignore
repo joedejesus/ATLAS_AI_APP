@@ -1,0 +1,41 @@
+# Entorno y archivos generados por Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Modelos y datos locales
+/models/
+/data/*
+!/data/info.json
+.cache/
+.huggingface/
+.hf_cache/
+hf_cache/
+huggingface_cache/
+AppData/
+
+# Builds e instaladores generados
+/build/
+/dist/
+/dist_ARM64/
+/dist_AMD64/
+/artifacts/
+/releases/
+*.exe
+*.msi
+*.msix
+
+# Archivos temporales y registros
+*.tmp
+*.temp
+*.log
+
+# Variables locales potencialmente sensibles
+.env
+.env.*
+!.env.example

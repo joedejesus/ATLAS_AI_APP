@@ -1,0 +1,20 @@
+{
+    "descripcion": "Atlas AI permite descargar, gestionar y ejecutar modelos de Hugging Face en tu equipo, y comparar sus respuestas.",
+    "version": "1.0.0",
+    "guia": [
+        "1. Abre el menú Modelos.",
+        "2. En Catálogo, elige un modelo recomendado y confirma la descarga.",
+        "3. Para descargar otro modelo, selecciona Descargar modelo e introduce su HF ID de Hugging Face.",
+        "4. Una vez descargado, selecciona Activar modelo descargado.",
+        "5. Vuelve al menú principal y selecciona Conversar.",
+        "6. Consulta la ficha en Modelos y las conversaciones en Historial."
+    ],
+    "flujo": [
+        "Catálogo o HF ID",
+        "Descargar",
+        "Activar",
+        "Ejecutar",
+        "Comparar"
+    ],
+    "nota": "Algunos modelos requieren aceptar sus condiciones en Hugging Face y configurar la autenticación para descargarlos. El espacio necesario y la velocidad dependen del modelo y del equipo. Si falla una descarga, revisa el HF ID, la conexión, el espacio disponible, los permisos y el detalle del error."
+}
