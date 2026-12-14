@@ -16,6 +16,14 @@ Atlas AI 1.0 está finalizado y validado en Windows ARM64 y Windows AMD64.
 
 ---
 
+## ¿Qué es Atlas AI?
+
+Atlas AI es una aplicación de terminal desarrollada en Python que permite descargar, gestionar y ejecutar modelos compatibles con Transformers de Hugging Face localmente en Windows.
+
+Su objetivo es simplificar el uso de modelos de lenguaje locales mediante una experiencia sencilla, controlada y centrada en el usuario.
+
+---
+
 ## Capacidades actuales
 
 - Descarga de modelos mediante HF ID.
@@ -42,6 +50,19 @@ Antes de instalar Atlas se recomienda disponer de:
 
 - Microsoft Visual C++ Redistributable x64.
 - Microsoft Visual C++ Redistributable x86.
+
+### Hardware recomendado
+
+El rendimiento de Atlas depende del modelo utilizado y de los recursos disponibles en el equipo.
+
+- Los modelos recomendados incluidos en el catálogo pueden ejecutarse en equipos con 8 GB de RAM.
+- Con 16 GB de RAM la experiencia suele ser más fluida.
+- Para un uso habitual y una mejor experiencia general se recomienda disponer de 32 GB de RAM.
+- Atlas descarga y almacena los modelos localmente, por lo que es importante disponer de espacio libre suficiente en disco.
+- Cuanto mayor sea el tamaño del modelo, mayores serán los requisitos de memoria, almacenamiento y tiempo de carga.
+- Salvo que se conozcan previamente sus requisitos, no se recomienda utilizar modelos que superen aproximadamente los 10 GB.
+
+Los requisitos reales pueden variar significativamente según el modelo seleccionado y las características del equipo.
 
 ### Conexión
 
@@ -83,12 +104,17 @@ AtlasInstaller_AMD64.exe
 
 Cada distribución debe utilizarse en su arquitectura correspondiente.
 
+Las versiones disponibles pueden descargarse desde la sección de Releases del repositorio.
+
+- [Releases](../../releases)
+
 ---
 
 ## Primer inicio
 
 Durante la primera ejecución:
 
+- Al iniciar Atlas se abre una ventana de consola y, tras unos segundos, aparece la aplicación.
 - Atlas crea automáticamente sus carpetas de trabajo.
 - Atlas inicializa su configuración local.
 - La primera carga de un modelo puede tardar más tiempo.
@@ -211,11 +237,22 @@ Consulta:
 
 ## 📚 Documentación
 
-- 📖 docs/00_VISION.md
-- 🗺️ docs/01_ROADMAP.md
-- 🏗️ docs/02_ARQUITECTURA.md
-- ✅ docs/03_OBJETIVO_FINAL.md
-- 📦 docs/04_DISTRIBUCION.md
-- 💻 docs/05_DESARROLLO.md
-- 🚀 docs/06_RELEASES.md
-- 🔐 docs/07_ACCESO_MODELOS_RESTRINGIDOS.md
+### Visión y planificación
+
+- 📖 [Visión](docs/00_VISION.md)
+- 🗺️ [Roadmap](docs/01_ROADMAP.md)
+- ✅ [Objetivo final](docs/03_OBJETIVO_FINAL.md)
+
+### Diseño técnico
+
+- 🏗️ [Arquitectura](docs/02_ARQUITECTURA.md)
+
+### Desarrollo y distribución
+
+- 💻 [Desarrollo](docs/05_DESARROLLO.md)
+- 📦 [Distribución](docs/04_DISTRIBUCION.md)
+- 🚀 [Preparación de releases](docs/06_RELEASES.md)
+
+### Modelos restringidos
+
+- 🔐 [Acceso a modelos restringidos](docs/07_ACCESO_MODELOS_RESTRINGIDOS.md)
